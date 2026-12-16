@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-public class redship : MonoBehaviour
+public class redshipSpawning: MonoBehaviour
 {
     [SerializeField] GameObject redShipPrefab;
     [SerializeField] List<Transform> spawnPoint;
